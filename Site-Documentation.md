@@ -1,5 +1,5 @@
 
-Project Overview (enhance the description from activity 1)
+**Project Overview** (enhance the description from activity 1)
 Project Team Description (team members, roles taken in project)
 Website Goals (intended audience, purpose of website)
 Content Structure (site map, content type, page templates)
