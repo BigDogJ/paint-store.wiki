@@ -10,7 +10,9 @@ For this project our team chose a Paint Factory/Retailer.We decided to do a Pain
 
 
 # **Project Team Description** 
-
+Jael Romain
+Hasie Chaz Richard Alexander
+Jared Sandy
 
 
 
