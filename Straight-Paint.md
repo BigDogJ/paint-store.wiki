@@ -57,7 +57,7 @@ The website is indented for persons who are looking for information about paint 
 
 
 
-Site Map:
+## Site Map:
 
 Straight Paint 
 
@@ -87,12 +87,7 @@ Contact Us
 
 
 
-
-
-
-
-
-Content type
+## Content type
 
 * Paints
 
@@ -107,9 +102,7 @@ Content type
 
 
 
-
-
-Page Templates
+## Page Templates
 
 
 
