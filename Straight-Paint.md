@@ -79,8 +79,17 @@ About Us
 
 Contact Us
 
- 
+Content type
 
+* Paints
+
+* Paint Supplies
+
+* Reviews
+
+
+Page Templates
+![image](https://user-images.githubusercontent.com/60389839/162998367-8b1dc1bc-5752-4687-a907-1969b5e92497.png)
 
 
 
@@ -92,9 +101,9 @@ Contact Us
 # **Website Design**
 
 
+WordPress Theme: https://wordpress.org/themes/material-design-google/
 
-
-
+The Material Design Google theme was the theme we wanted, it contained 
 
 
 (theme, popularity, url link, rationale for choice)
@@ -105,7 +114,8 @@ Contact Us
 
 # **Functionality**
 Custom queries where used to display all the sites content, this would be the custom post types which are Sale, Interior, Exterior and Supplies. 
-The different Roles that were created goes as follow ;- 
+
+The different User Roles that were created goes as follow ;- 
 Support Staff - which has access to publish new supplies
 Executive Designer - Which has access to publish new paint colors.
 Sales Expert- Which takes a look at all inventory and determines which products can be placed on sale. 
