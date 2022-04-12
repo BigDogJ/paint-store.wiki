@@ -89,7 +89,8 @@ Content type
 
 
 Page Templates
-![image](https://user-images.githubusercontent.com/60389839/162998367-8b1dc1bc-5752-4687-a907-1969b5e92497.png)
+![image](https://user-images.githubusercontent.com/60389839/162998624-1f07462c-ce3c-4a4f-9daf-4c858315a25c.png)
+
 
 
 
