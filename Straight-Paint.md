@@ -102,7 +102,7 @@ Contact Us
 
 
 
-## Page Templates
+## Page Template
 
 
 
