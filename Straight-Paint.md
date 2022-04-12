@@ -66,12 +66,10 @@ The website is indented for persons who are looking for information about paint 
 
 
 # **Functionality**
+Custom queries where used to display all the sites content, this would be the custom post types which are Sale, Interior, Exterior and Supplies. 
+The different Roles that were created goes as follow ;- 
+Support Staff - which has access to publish new supplies
+Executive Designer - Which has access to publish new paint colors.
+Sales Expert- Which takes a look at all inventory and determines which products can be placed on sale. 
 
-
-
-
-
-
-
- (queries, user roles, search)
 
