@@ -1,5 +1,5 @@
 # **Project Overview**
-For this project our team chose a Paint Factory/Retailer. We decided to do a Paint Factory website that provides customers with a wide variety of paint and painting supplies. The purpose of this website is to bring an innovative, modern, well structured design to the current paint retailing websites available. Users should feel at home on the site , navigation should be simple and the colors on display should enhance the aesthetic of the website . The main  content found on this website is paint, painting equipment, reviews. Users can view the paints and paint equipment available, leave reviews about the paint, navigation of some paints .                                                                                                   
+For this project our team chose a Paint Factory/Retailer. We decided to do a Paint Factory website that provides customers with a wide variety of paint and painting supplies. The purpose of this website is to bring an innovative, modern, well structured design to the current paint retailing websites available. Users should feel at home on the site , navigation should be simple and the colors on display should enhance the aesthetic of the website . The main  content found on this website is paint, painting equipment, reviews. Users can view the paints and paint equipment available, leave reviews about the paint and  navigate through our variety of paints .                                                                                                   
 
 This website contains seven(7) pages: Home, Paint(Interior Paints, Exterior Paints, Paint Supplies), About Us, Contact Us. 
 
@@ -26,25 +26,19 @@ CONTACT US
 The fourth page in the nav bar would be  the Contact Us page, on this page users would be able enter  their name, email, phone number and a message. On this page users would also find the address, phone number and email for the paint retailer. 
 
 
-
-
-
-
-
-
-
 # **Project Team Description** 
 * Jael Romain - Team Lead(Live Search, User Roles )
-* Hasie Chaz Richard Alexander- Adding Posts and Custom Posts
+* Hasie Chaz Richard Alexander- Adding Posts and Custom Queries
 * Jared Sandy - Interior and Exterior Descriptions
 
 
 
 # **Website Goals**
+
 * Provides customers with all the necessary information about paint and supplies 
 * Contain a contact page where customers can enquire for additional details
 * An about page that displays detail about the company.
-* 
+* Provide a review system for consumers to give their feedback on the company and its products
 
 The website is indented for persons who are looking for information about paint and the services offered at Straight Paint.
 
@@ -79,6 +73,9 @@ About Us
 
 Contact Us
 
+
+
+
 Content type
 
 * Paints
@@ -86,6 +83,9 @@ Content type
 * Paint Supplies
 
 * Reviews
+
+
+
 
 
 
@@ -100,30 +100,29 @@ Page Templates
 
 
 
-(site map, content type, page templates)
-
-
 
 # **Website Design**
 
 
 WordPress Theme: https://wordpress.org/themes/material-design-google/
 
-The Material Design Google theme was the theme we wanted, it contained 
-
-
-(theme, popularity, url link, rationale for choice)
-
-
+The Material Design Google theme was the theme we wanted, its not the most popular theme as it manages to get at least 20 downloads as of the past month  but it suited our project perfectly. Using this theme it allowed us to utilize the Material design plugin which gave us the ability to customize the site to our liking as it provides the navigation, typography and shapes we desired especially for the posts. 
 
 
 
 # **Functionality**
+
+## Custom Queries
+
 Custom queries where used to display all the sites content, this would be the custom post types which are Sale, Interior, Exterior and Supplies. 
+
+## User Roles
 
 The different User Roles that were created goes as follow ;- 
 Support Staff - which has access to publish new supplies
 Executive Designer - Which has access to publish new paint colors.
 Sales Expert- Which takes a look at all inventory and determines which products can be placed on sale. 
 
+## Live Search 
 
+We designed the live search so that it doesn't just search for paints but anything related to the word entered. This allows users to find different types of content from the site. Things like posts, reviews, paints, paint supplies etc. 
