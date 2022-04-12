@@ -45,6 +45,14 @@ The website is indented for persons who are looking for information about paint 
 
 
 
+
+
+
+
+
+
+
+
 # **Content Structure** 
 
 
@@ -76,6 +84,14 @@ Contact Us
 
 
 
+
+
+
+
+
+
+
+
 Content type
 
 * Paints
@@ -89,12 +105,18 @@ Content type
 
 
 
+
+
+
+
 Page Templates
 
 
 
 
 ![image](https://user-images.githubusercontent.com/60389839/162998624-1f07462c-ce3c-4a4f-9daf-4c858315a25c.png)
+
+
 
 
 
