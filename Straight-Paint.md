@@ -1,24 +1,42 @@
 # **Project Overview**
-For this project our team chose a Paint Factory/Retailer.We decided to do a Paint Factory website that provides customers with a wide variety of paint and painting supplies. 
+For this project our team chose a Paint Factory/Retailer. We decided to do a Paint Factory website that provides customers with a wide variety of paint and painting supplies. The purpose of this website is to bring an innovative, modern, well structured design to the current paint retailing websites available. Users should feel at home on the site , navigation should be simple and the colors on display should enhance the aesthetic of the website . The main  content found on this website is paint, painting equipment, reviews. Users can view the paints and paint equipment available, leave reviews about the paint, navigation of some paints .                                                                                                   
 
+This website contains seven(7) pages: Home, Paint(Interior Paints, Exterior Paints, Paint Supplies), About Us, Contact Us. 
 
+HOME PAGE
+
+The Home page is the first page that will be displayed when a user accesses the website, you will be greeted with a welcome message and a live slideshow , going through a number of paint related images, list of interior exterior and paint supplies for viewing and picking. 
+
+ REVIEWS
+
+The first page in the nav would be the Reviews page, this page would have a list of posts from users givingg feedback on the product they both and they can share their experiences good or bad. 
+
+PAINT PAGE
 
  
+Second page along the nav bar is the Paint page, this page would contain links to the Interior Paint and  Exterior Paint subpages. When a user accesses any one of these subpages, it describes the types of paint, where the paint is bought and it also describes the paint. 
+
+                                                                 
+ABOUT US
+
+The third page in the nav bar is the About Us page, here on this page users would find information about the paint retailer,  things like its history and achievements over the years of operating in the paint retailing business.  
+
+CONTACT US
+
+The fourth page in the nav bar would be  the Contact Us page, on this page users would be able enter  their name, email, phone number and a message. On this page users would also find the address, phone number and email for the paint retailer. 
 
 
-(enhance the description from activity 1)
+
+
+
+
+
 
 
 # **Project Team Description** 
-* Jael Romain
-* Hasie Chaz Richard Alexander
-* Jared Sandy
-
-
-
-
-
-(team members, roles taken in project)
+* Jael Romain - Team Lead(Live Search, User Roles )
+* Hasie Chaz Richard Alexander- Adding Posts and Custom Posts
+* Jared Sandy - Interior and Exterior Descriptions
 
 
 
@@ -28,12 +46,6 @@ For this project our team chose a Paint Factory/Retailer.We decided to do a Pain
 * An about page that displays detail about the company.
 * 
 
-
-
-
-
-
-(intended audience, purpose of website)
 The website is indented for persons who are looking for information about paint and the services offered at Straight Paint.
 
 
@@ -42,6 +54,32 @@ The website is indented for persons who are looking for information about paint 
 # **Content Structure** 
 
 
+
+Site Map:
+
+Straight Paint 
+
+
+Pages : 
+
+
+Home
+
+Reviews 
+
+Paint
+
+- Interior Paints
+
+- Exterior Paints 
+
+- Paint Supplies
+
+About Us
+
+Contact Us
+
+ 
 
 
 
