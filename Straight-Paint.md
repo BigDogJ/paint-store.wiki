@@ -1,6 +1,5 @@
 # **Project Overview**
-A website that provides a customers with a wide variety of paint and painting supplies. 
-
+For this project our team chose a Paint Factory/Retailer.We decided to do a Paint Retailer website that provides customers with a wide variety of paint and painting supplies. 
 
 
 
