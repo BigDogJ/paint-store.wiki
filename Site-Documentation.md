@@ -20,7 +20,7 @@
 
 
 
-# **Website Goals **
+# **Website Goals**
 
 
 
@@ -44,7 +44,7 @@
 
 
 
-# **Website Design **
+# **Website Design**
 
 
 
